@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Events | Intellipulse Solutions</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="footer.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="ips-header.css">
+    <link rel="stylesheet" href="events.css">
+    <script src="footer.js" defer></script>
+</head>
+
+<body>
+
+    <!-- ===== IPS HEADER ===== -->
+    <div role="banner" class="ipx-header" id="ipxHeader">
+        <div class="ipx-header__bar">
+
+            <a class="ipx-brand" href="index.html" aria-label="Intellipulse Solutions LLP home">
+                <span class="ipx-brand__logo"><img src="./img/IPS%20Logo.avif" alt="Intellipulse Solutions Logo"
+                        width="48" height="48"></span>
+                <span class="ipx-brand__text">
+                    <strong>INTELLIPULSE SOLUTIONS LLP</strong>
+                    <small>PEOPLE · PURPOSE · PROGRESS</small>
+                </span>
+            </a>
+
+            <div role="navigation" class="ipx-nav" id="ipxNav" aria-label="Main navigation">
+                <a class="ipx-current" href="index.html" style="--i:1">Home</a>
+                <a href="events.html" style="--i:2">Events</a>
+                <a href="solutions.html" style="--i:3">Solutions</a>
+                <!-- <a href="policies.html" style="--i:4">Privacy Policy</a> -->
+
+                <!-- shows ONLY inside the mobile menu -->
+                <a class="ipx-nav__login" href="login.html" style="--i:5">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <circle cx="12" cy="8" r="4" />
+                        <path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7" />
+                    </svg>
+                    <span>Log in</span>
+                </a>
+            </div>
+
+            <div class="ipx-header__right">
+                <!-- shows ONLY on desktop -->
+                <a class="ipx-login" href="login.html">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <circle cx="12" cy="8" r="4" />
+                        <path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7" />
+                    </svg>
+                    <span>Log in</span>
+                </a>
+
+                <button class="ipx-burger" id="ipxMenuBtn" type="button" aria-label="Open menu" aria-expanded="false"
+                    aria-controls="ipxNav">
+                    <span class="ipx-burger__icon" aria-hidden="true"><i></i><i></i></span>
+                </button>
+            </div>
+
+        </div>
+    </div>
+    <div class="ipx-overlay" id="ipxOverlay"></div>
+
+    <!-- your page content goes here -->
+
+    <script src="ips-header.js"></script>
+
+
+
+
+
+
+
+    <!-- PASTE YOUR HEADER HERE (including the ips-header.js script) -->
+
+    <main class="ev-page">
+        <section class="ev-hero">
+            <div class="ev-wrap">
+                <span class="ev-tag ev-rev">Intellipulse Solutions &bull; Events</span>
+                <h1 class="ev-rev">We Don't Just Host Events.<br><em>We Create Moments.</em></h1>
+                <p class="ev-rev">From mega festivals to quiet retreats, we curate, design and execute experiences that
+                    people remember long after the lights go down.</p>
+                <div class="ev-actions ev-rev"><a href="#ev-all" class="ev-btn">Explore Events</a><a href="#dhaar"
+                        class="ev-btn ghost">Meet DHAAR</a></div>
+                <!-- <div class="ev-stats ev-rev">
+                    <div><b data-n="6">6</b>Event formats</div>
+                    <div><b data-n="5">5</b> events</div>
+                    <div><b data-n="1">1</b>Mega festival</div>
+                </div> -->
+            </div>
+            <svg class="ev-peaks" viewBox="0 0 1200 200" preserveAspectRatio="none" aria-hidden="true">
+                <path class="back" d="M0 200V120L180 40 330 130 520 20 720 140 900 50 1060 120 1200 60V200Z" />
+                <path class="front" d="M0 200V165L220 95 420 175 640 90 860 180 1040 105 1200 155V200Z" />
+            </svg>
+        </section>
+
+        <div class="ev-marq">
+            <div id="ev-marq"></div>
+        </div>
+
+        <section class="ev-sec ev-light">
+            <div class="ev-wrap">
+                <div class="ev-head ev-rev"><span class="ev-tag">What we do</span>
+                    <h2>Events for every <em>kind of story</em></h2>
+                    <p>One team, from first idea to final applause.</p>
+                </div>
+                <div class="ev-chips ev-rev"><span>Corporate Events</span><span>Tests &amp; Assessments</span><span>Job
+                        Fairs</span><span>Conventions</span><span>Seminars</span><span>Arts &amp;
+                        Music</span><span>Corporate Outbound</span><span>Inclusion Film Screenings +
+                        Masterclass</span><span>Retreats</span><span>Community Drives</span><span>Customized Travel Experiences</span><span>Networking Events</span></div>
+                <div id="ev-all" class="ev-filter ev-rev"><button class="on" data-f="all">All</button><button
+                        data-f="festival">Festivals</button><button data-f="retreat">Retreats</button><button
+                        data-f="career">Career</button><button data-f="community">Community</button></div>
+                <div class="ev-grid">
+                    <article class="ev-card ev-rev" data-c="festival">
+                        <div class="im"><img src="./dhar/poe.jpeg" alt="Poetry Wordmeisters Fest" loading="lazy"><span
+                                class="dt">18-19 Apr 2026</span></div>
+                        <div class="tx">
+                            <h3>Poetry Wordmeisters Fest</h3>
+                            <p>Giving wings to verse. Two days celebrating the beauty of Urdu poetry, a language of love
+                                and expression.</p><a href="#ev-contact">Plan something similar &rarr;</a>
+                        </div>
+                    </article>
+                    <article class="ev-card ev-rev" data-c="retreat">
+                        <div class="im"><img src="./dhar/IMG_6373.jpeg" alt="Metamorphosis retreat" loading="lazy"><span
+                                class="dt">02 - 07 Oct</span></div>
+                        <div class="tx">
+                            <h3>Metamorphosis</h3>
+                            <p>An inner reflection retreat surrounded by Dharamshala's natural beauty. Limited slots,
+                                early-bird offers.</p><a href="#ev-contact">Enquire for retreats &rarr;</a>
+                        </div>
+                    </article>
+                    <article class="ev-card ev-rev" data-c="career">
+                        <div class="im"><img src="./dhar/IMG_6375.jpeg" alt="Career Chronicles" loading="lazy"><span
+                                class="dt">Online &bull; 2 to 6 pm</span></div>
+                        <div class="tx">
+                            <h3>Career Chronicles</h3>
+                            <p>Find your career fit with expert speakers from the army, marketing and literature, live
+                                and online.</p><a href="#ev-contact">Host a career event &rarr;</a>
+                        </div>
+                    </article>
+                    <article class="ev-card ev-rev" data-c="community">
+                        <div class="im"><img src="./dhar/clen.jpeg" alt="Cleaner Dharamshala drive" loading="lazy"><span
+                                class="dt">Community</span></div>
+                        <div class="tx">
+                            <h3>Cleaner Dharamshala</h3>
+                            <p>A small step with Oggy Holidays, Travelshala and partners towards a cleaner mountain
+                                town.</p><a href="#ev-contact">Start a drive &rarr;</a>
+                        </div>
+                    </article>
+                    <article class="ev-card ev-rev" data-c="festival">
+                        <div class="im"><img src="./img/dhar2.jpeg" alt="DHAAR festival" loading="lazy"><span
+                                class="dt">TIPA, McLeodganj</span></div>
+                        <div class="tx">
+                            <h3>DHAAR Festival</h3>
+                            <p>Our mega festival for brands with a story to share. Scroll down for the full experience.
+                            </p><a href="#dhaar">Jump to DHAAR &rarr;</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="dhaar" class="ev-dhaar">
+            <div class="ev-bunting"><svg viewBox="0 0 1200 70" preserveAspectRatio="none" aria-hidden="true">
+                    <g id="ev-flags"></g>
+                </svg></div>
+            <div class="ev-conf" id="ev-conf" aria-hidden="true"></div>
+            <div class="ev-wrap">
+                <div class="ev-dh-top">
+                    <div class="ev-rev"><span class="ev-tag">Our mega festival</span>
+                        <h2>DHA<em>AR</em></h2>
+                        <p>A festival of brands with stories to tell. Flea-market charm, music, art, conversations and
+                            film come together under the Dhauladhar sky at TIPA, McLeodganj.</p>
+                        <div class="ev-dh-meta"><span>27 Dec 2025</span><span>TIPA,
+                                McLeodganj</span><span>Dharamshala</span></div>
+                        <div class="ev-actions"><a href="#ev-contact" class="ev-btn">Be a Part of DHAAR</a><a
+                                href="#ev-hl" class="ev-btn ghost">See Highlights</a></div>
+                    </div>
+                    <div class="ev-cut ev-rev"><img src="./img/dhar2.jpeg" alt="DHAAR poster">
+                        <div class="ev-sticker s1">Brands<br>with a<br>Story</div>
+                        <div class="ev-sticker s2">Live<br>Music<br>&amp; Art</div>
+                    </div>
+                </div>
+                <div class="ev-feat">
+                    <div class="ev-rev"><svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M5 8h14l-1 13H6zM9 8V6a3 3 0 0 1 6 0v2" />
+                        </svg>
+                        <h4>Brand Bazaar</h4>
+                        <p>Pop-up stalls and stories from local and indie brands.</p>
+                    </div>
+                    <div class="ev-rev"><svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path
+                                d="M9 18V5l11-2v13M9 18a3 3 0 1 1-6 0 3 3 0 0 1 6 0M20 16a3 3 0 1 1-6 0 3 3 0 0 1 6 0" />
+                        </svg>
+                        <h4>Music &amp; Arts</h4>
+                        <p>Performances and installations that fill the venue.</p>
+                    </div>
+                    <div class="ev-rev"><svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M3 10h18v10H3zM3 10l2-5 16 1-1 4M8 5l3 5M14 6l3 4" />
+                        </svg>
+                        <h4>Film &amp; Masterclass</h4>
+                        <p>Inclusion film screenings followed by guest conversations.</p>
+                    </div>
+                    <div class="ev-rev"><svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M2 20l7-13 4 7 3-4 6 10zM7 11l2 2 2-2" />
+                        </svg>
+                        <h4>Mountain Vibes</h4>
+                        <p>Dharamshala's backdrop makes every moment shareable.</p>
+                    </div>
+                </div>
+                <div id="ev-hl" class="ev-hl ev-rev">
+                    <h3>Highlights &amp; Sponsors</h3><img src="images/dhaar-highlights.png"
+                        alt="DHAAR sponsors and highlights: guest of honour Onir and screening of We Are Faheem and Karun"
+                        loading="lazy">
+                    <p>Guest of Honour Onir &bull; Screening of "We Are Faheem &amp; Karun"</p>
+                </div>
+                <div class="ev-dh-cta ev-rev">
+                    <h3>Next edition? Be there first.</h3>
+                    <div class="ev-actions"><a class="ev-btn"
+                            href="mailto:connect@intellipulsesolutions.com?subject=DHAAR%20Enquiry">Become a
+                            Partner</a><a class="ev-btn ghost" href="https://wa.me/919289470114" target="_blank"
+                            rel="noopener">WhatsApp Us</a></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="ev-gallery" class="ev-sec ev-light">
+            <div class="ev-wrap">
+                <div class="ev-head ev-rev"><span class="ev-tag">Gallery</span>
+                    <h2>Moments we've <em>captured</em></h2>
+                    <p>A peek into our events, retreats and community drives.</p>
+                </div>
+                <div class="ev-gal">
+                    <figure class="ev-rev"><img src="./img/dhar.jpeg" alt="DHAAR festival crowd" loading="lazy">
+                        <figcaption>DHAAR 2025</figcaption>
+                    </figure>
+                    <figure class="ev-rev"><img src="./dhar/poe.jpeg" alt="Poetry fest stage" loading="lazy">
+                        <figcaption>Poetry Wordmeisters Fest</figcaption>
+                    </figure>
+                    <figure class="ev-rev"><img src="images/gallery-3.jpg" alt="Retreat session" loading="lazy">
+                        <figcaption>Metamorphosis Retreat</figcaption>
+                    </figure>
+                    <figure class="ev-rev"><img src="./dhar/clen.jpeg" alt="Community clean-up drive" loading="lazy">
+                        <figcaption>Cleaner Dharamshala</figcaption>
+                    </figure>
+                    <figure class="ev-rev"><img src="./dhar/IMG_6371.jpeg" alt="Brand bazaar stalls" loading="lazy">
+                        <figcaption>Brand Bazaar</figcaption>
+                    </figure>
+                    <figure class="ev-rev"><img src="./dhar/IMG_6375.jpeg" alt="Film screening and masterclass"
+                            loading="lazy">
+                        <figcaption>Film &amp; Masterclass</figcaption>
+                    </figure>
+                    <figure class="ev-rev"><img src="images/gallery-7.jpg" alt="Live music performance" loading="lazy">
+                        <figcaption>Live Music</figcaption>
+                    </figure>
+                    <figure class="ev-rev"><img src="images/gallery-8.jpg" alt="Team behind the scenes" loading="lazy">
+                        <figcaption>Behind the scenes</figcaption>
+                    </figure>
+                    <figure class="ev-rev"><img src="images/gallery-9.jpg" alt="Guests and speakers" loading="lazy">
+                        <figcaption>Guests &amp; Speakers</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+        <div class="ev-lb" id="ev-lb"><button aria-label="Close">&times;</button><img alt=""></div>
+
+        <section id="ev-contact" class="ev-sec ev-contact">
+            <div class="ev-wrap">
+                <span class="ev-tag ev-rev">Let's plan yours</span>
+                <h2 class="ev-rev">Have an event in mind?</h2>
+                <p class="ev-rev">Corporate, cultural, educational or personal: tell us your idea and we will curate,
+                    design and execute it.</p>
+                <div class="ev-actions ev-rev"><a class="ev-btn"
+                        href="mailto:connect@intellipulsesolutions.com">connect@intellipulsesolutions.com</a><a
+                        class="ev-btn ghost" href="mailto:intellipulse.solutions@intellipulsesolutions.com">Write to our
+                        events desk</a><a class="ev-btn ghost" href="https://wa.me/919289470114" target="_blank"
+                        rel="noopener">WhatsApp +91 92894 70114</a></div>
+            </div>
+        </section>
+    </main>
+
+    <!-- PASTE YOUR FOOTER HERE (including its year script) -->
+
+    <script src="events.js"></script>
+
+
+
+
+
+    
+<!-- =====================================================
+     INTELLIPULSE SOLUTIONS LLP — MODERN FOOTER
+===================================================== -->
+
+<footer class="ips-footer" id="ips-footer">
+
+  <div class="ips-footer__top-line"></div>
+
+  <div class="ips-footer__container">
+
+    <!-- COLUMN 01: COMPANY INFORMATION -->
+    <div class="ips-footer__company">
+
+      <span class="ips-footer__eyebrow">
+        GET IN TOUCH
+      </span>
+
+      <h3 class="ips-footer__company-name">
+        INTELLIPULSE<br>
+        <span>SOLUTIONS LLP.</span>
+      </h3>
+
+      <div class="ips-footer__divider"></div>
+
+      <div class="ips-footer__details">
+
+        <div class="ips-footer__detail">
+          <span class="ips-footer__detail-icon">
+            <svg viewBox="0 0 24 24" fill="none">
+              <path d="M12 21s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/>
+              <circle cx="12" cy="9" r="2.5"/>
+            </svg>
+          </span>
+
+          <p>
+            Red House Rakkar, Rakkar Road,<br>
+            Near Nag Mandir, Dharamshala 176215,<br>
+            Himachal Pradesh, India
+          </p>
+        </div>
+
+        <a href="mailto:connect@intellipulsesolutions.com"
+           class="ips-footer__detail">
+
+          <span class="ips-footer__detail-icon">
+            <svg viewBox="0 0 24 24" fill="none">
+              <rect x="3" y="5" width="18" height="14" rx="2"/>
+              <path d="m3 7 9 6 9-6"/>
+            </svg>
+          </span>
+
+          <p>connect@intellipulsesolutions.com</p>
+        </a>
+
+        <a href="tel:+919289470114"
+           class="ips-footer__detail">
+
+          <span class="ips-footer__detail-icon">
+            <svg viewBox="0 0 24 24" fill="none">
+              <path d="M7 3H4a1 1 0 0 0-1 1c0 9.4 7.6 17 17 17a1 1 0 0 0 1-1v-3l-5-2-2 2a14 14 0 0 1-6-6l2-2-2-5Z"/>
+            </svg>
+          </span>
+
+          <p>+91 9289470114</p>
+        </a>
+
+      </div>
+
+      <a class="ips-footer__location"
+         href="https://www.google.com/maps/search/?api=1&query=Red+House+Rakkar+Dharamshala+Himachal+Pradesh+India"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="ips-footer__location-icon">
+          <svg viewBox="0 0 24 24" fill="none">
+            <path d="M12 21s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/>
+            <circle cx="12" cy="9" r="2.5"/>
+          </svg>
+        </div>
+
+        <span>
+          <strong>VISIT OUR LOCATION</strong>
+          <small>Dharamshala, Himachal Pradesh</small>
+        </span>
+
+        <span class="ips-footer__location-arrow">↗</span>
+      </a>
+
+    </div>
+
+
+    <!-- COLUMN 02: MENU -->
+    <div class="ips-footer__menu">
+
+      <span class="ips-footer__eyebrow">
+        EXPLORE
+      </span>
+
+      <h2 class="ips-footer__heading">Menu<span>.</span></h2>
+
+      <p class="ips-footer__description">
+        Discover our work, explore our solutions
+        and stay connected with us.
+      </p>
+
+      <nav class="ips-footer__nav">
+ <a href="index.html" class="ips-footer__nav-link">
+          <span>01</span>
+          Home
+          <i>↗</i>
+        </a>
+
+        <a href="events.html" class="ips-footer__nav-link">
+          <span>02</span>
+          Events
+          <i>↗</i>
+        </a>
+
+        <a href="solutions.html" class="ips-footer__nav-link">
+          <span>03</span>
+          Solutions
+          <i>↗</i>
+        </a>
+
+        <a href="policies.html" class="ips-footer__nav-link">
+          <span>04</span>
+          Privacy Policy
+          <i>↗</i>
+        </a>
+
+      </nav>
+
+    </div>
+
+
+    <!-- COLUMN 03: SOCIAL LINKS -->
+    <div class="ips-footer__social">
+
+      <span class="ips-footer__eyebrow">
+        LET'S CONNECT
+      </span>
+
+      <h2 class="ips-footer__heading">
+        Socials<span>.</span>
+      </h2>
+
+      <p class="ips-footer__description">
+        Follow our journey, discover updates
+        and build meaningful connections.
+      </p>
+
+      <div class="ips-footer__social-list">
+
+        <!-- WHATSAPP -->
+        <a href="https://wa.me/919289470114"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="ips-footer__social-link">
+
+          <span class="ips-footer__social-icon ips-whatsapp">
+            <svg viewBox="0 0 24 24" fill="none">
+              <path d="M20 11.5a8.2 8.2 0 0 1-12.1 7.2L4 20l1.3-3.7A8.2 8.2 0 1 1 20 11.5Z"/>
+              <path d="M9 8.5c.4 2.5 2 4.2 4.5 5l1.5-1.2 2 1c-.2 1.2-1.2 2-2.5 2-3.5-.5-6.5-3.5-7-7 0-1.2.8-2.3 2-2.5l1 2L9 8.5Z"/>
+            </svg>
+          </span>
+
+          <span>
+            <strong>Collaborations</strong>
+            <small>Connect with our team</small>
+          </span>
+
+          <i>↗</i>
+        </a>
+
+
+        <!-- INSTAGRAM -->
+        <a href="https://www.instagram.com/"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="ips-footer__social-link">
+
+          <span class="ips-footer__social-icon ips-instagram">
+            <svg viewBox="0 0 24 24" fill="none">
+              <rect x="3" y="3" width="18" height="18" rx="5"/>
+              <circle cx="12" cy="12" r="4"/>
+              <circle cx="17.5" cy="6.5" r="1"/>
+            </svg>
+          </span>
+
+          <span>
+            <strong>Activity Updates</strong>
+            <small>Follow us on Instagram</small>
+          </span>
+
+          <i>↗</i>
+        </a>
+
+
+        <!-- FACEBOOK -->
+        <a href="https://www.facebook.com/"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="ips-footer__social-link">
+
+          <span class="ips-footer__social-icon ips-facebook">
+            <svg viewBox="0 0 24 24" fill="none">
+              <path d="M14 21v-8h3l.5-4H14V7c0-1.2.4-2 2-2h2V1.5C17.2 1.3 16.2 1 14.5 1 11 1 9 3 9 6.5V9H6v4h3v8Z"/>
+            </svg>
+          </span>
+
+          <span>
+            <strong>Activity Updates</strong>
+            <small>Join our Facebook community</small>
+          </span>
+
+          <i>↗</i>
+        </a>
+
+
+        <!-- LINKEDIN -->
+        <a href="https://www.linkedin.com/"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="ips-footer__social-link">
+
+          <span class="ips-footer__social-icon ips-linkedin">
+            <svg viewBox="0 0 24 24" fill="none">
+              <path d="M5 8.5H2V22h3V8.5ZM3.5 2A1.8 1.8 0 1 0 3.5 5.6 1.8 1.8 0 0 0 3.5 2ZM22 14c0-4-2.1-5.8-4.8-5.8a4.2 4.2 0 0 0-3.7 2V8.5h-3V22h3v-7.4c0-2 .4-4 2.9-4s2.6 2.2 2.6 4.1V22h3Z"/>
+            </svg>
+          </span>
+
+          <span>
+            <strong>Build Connections</strong>
+            <small>Connect professionally</small>
+          </span>
+
+          <i>↗</i>
+        </a>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+  <!-- BOTTOM BAR -->
+  <div class="ips-footer__bottom">
+
+    <p>
+      © <span id="ips-footer-year"></span>
+      Intellipulse Solutions LLP. All rights reserved.
+    </p>
+
+    <p class="ips-footer__bottom-tagline">
+      CONNECTING IDEAS. CREATING POSSIBILITIES.
+    </p>
+
+    <a href="#top" class="ips-footer__back-top">
+      BACK TO TOP <span>↑</span>
+    </a>
+
+  </div>
+
+</footer>
+
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    const year = document.getElementById("ips-footer-year");
+    if (year) year.textContent = new Date().getFullYear();
+  });
+</script>
+</body>
+
+</html>

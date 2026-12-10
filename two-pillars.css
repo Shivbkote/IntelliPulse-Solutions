@@ -1,0 +1,309 @@
+.ipx-pillars {
+    --g: #0a493d;
+    --d: #0b251e;
+    --c: #ecd6b1;
+    --b: #4e3c26;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: clamp(16px, 3vh, 28px);
+    min-height: 100vh;
+    padding: clamp(20px, 3.5vh, 40px) 24px;
+    overflow: hidden;
+    background: radial-gradient(circle at 50% 45%, var(--g), var(--d) 48%, #000 100%);
+    color: #fff;
+    font-family: "DM Sans", sans-serif;
+}
+
+.ipx-pillars *,
+.ipx-pillars *::before,
+.ipx-pillars *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.ipx-pillars svg {
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.ipx-head {
+    text-align: center;
+}
+
+.ipx-pillars h2,
+.ipx-pillars h3 {
+    font-family: "Playfair Display", Georgia, serif;
+    color: #fff;
+    line-height: 1.15;
+}
+
+.ipx-pillars h2 {
+    font-size: clamp(32px, 6vh, 50px);
+    font-weight: 700;
+}
+
+.ipx-pillars em {
+    color: var(--c);
+    font-weight: 500;
+}
+
+.ipx-head p {
+    margin-top: 4px;
+    color: var(--c);
+    font-size: 15px;
+}
+
+.ipx-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 100px minmax(0, 1fr);
+    gap: 16px;
+    width: 100%;
+    max-width: 1080px;
+    margin: 0 auto !important;
+}
+
+.ipx-card {
+    --x: 50%;
+    --y: 0%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 16px 30px 20px !important;
+    border: 1px solid rgba(236, 214, 177, .35);
+    border-radius: 200px 200px 24px 24px;
+    background:
+        radial-gradient(260px circle at var(--x) var(--y), rgba(236, 214, 177, .16), transparent 70%),
+        linear-gradient(170deg, var(--b), #000 120%);
+}
+
+.ipx-card--events {
+    background:
+        radial-gradient(260px circle at var(--x) var(--y), rgba(236, 214, 177, .16), transparent 70%),
+        linear-gradient(170deg, var(--g), #000 120%);
+}
+
+.ipx-art {
+    width: 100%;
+    height: clamp(110px, 21vh, 180px);
+    color: var(--c);
+}
+
+.ipx-art .ipx-faint,
+.ipx-link .ipx-faint {
+    opacity: .3;
+}
+
+.ipx-art .ipx-solid {
+    fill: var(--c);
+}
+
+.ipx-art .ipx-beam {
+    fill: rgba(255, 255, 255, .1);
+    stroke: none;
+}
+
+.ipx-art .ipx-dash {
+    stroke-dasharray: 2 7;
+    stroke: #fff;
+}
+
+.ipx-pillars svg .ipx-dot {
+    fill: #fff;
+    stroke: none;
+}
+
+.ipx-over {
+    margin-top: 14px;
+    color: var(--c);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.ipx-card h3 {
+    margin: 6px 0 8px !important;
+    font-size: clamp(21px, 2.3vw, 29px);
+    font-weight: 600;
+}
+
+.ipx-card h3 em {
+    display: block;
+}
+
+.ipx-card p {
+    max-width: 430px;
+    font-size: 14.5px;
+    line-height: 1.6;
+}
+
+.ipx-card strong {
+    color: var(--c);
+}
+
+.ipx-card ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    margin-top: auto !important;
+    padding-top: 14px !important;
+    list-style: none;
+}
+
+.ipx-card li {
+    padding: 5px 14px !important;
+    border: 1px solid rgba(236, 214, 177, .4);
+    border-radius: 99px;
+    background: rgba(0, 0, 0, .3);
+    color: var(--c);
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.ipx-link {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: var(--c);
+}
+
+.ipx-link svg {
+    width: 100%;
+    height: 200px;
+}
+
+.ipx-link .ipx-ring--white {
+    stroke: #fff;
+}
+
+.ipx-link span {
+    font-family: "Playfair Display", Georgia, serif;
+    font-style: italic;
+    font-size: 18px;
+}
+
+.ipx-cta {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px 24px;
+    text-align: center;
+}
+
+.ipx-cta p {
+    font-family: "Playfair Display", Georgia, serif;
+    font-style: italic;
+    font-size: 20px;
+}
+
+.ipx-cta a {
+    display: inline-flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 12px 28px !important;
+    border-radius: 99px;
+    background: var(--c);
+    color: var(--d);
+    font-weight: 700;
+    text-decoration: none;
+    transition: background .25s;
+}
+
+.ipx-cta a:hover {
+    background: #fff;
+}
+
+.ipx-cta a:focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 3px;
+}
+
+/* Animation (only when JavaScript runs) */
+.ipx-js .ipx-reveal {
+    opacity: 0;
+    translate: 0 18px;
+    transition: opacity .6s, translate .6s;
+}
+
+.ipx-js .ipx-reveal.ipx-in {
+    opacity: 1;
+    translate: 0 0;
+}
+
+.ipx-js .ipx-ring {
+    stroke-dasharray: 1;
+    stroke-dashoffset: 1;
+    transition: stroke-dashoffset 1.6s ease .3s;
+}
+
+.ipx-js .ipx-in .ipx-ring {
+    stroke-dashoffset: 0;
+}
+
+/* Tablet and mobile */
+@media (max-width: 860px) {
+    .ipx-pillars {
+        min-height: 0;
+        padding: 40px 14px;
+        gap: 24px;
+    }
+
+    .ipx-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 0;
+        max-width: 480px;
+    }
+
+    .ipx-card {
+        padding: 14px 18px 22px !important;
+        border-radius: 160px 160px 22px 22px;
+    }
+
+    .ipx-art {
+        height: 130px;
+    }
+
+    .ipx-card h3 {
+        font-size: 24px;
+    }
+
+    .ipx-card p {
+        font-size: 15px;
+    }
+
+    .ipx-link {
+        height: 110px;
+        position: relative;
+    }
+
+    .ipx-link svg {
+        height: 110px;
+    }
+
+    .ipx-link span {
+        position: absolute;
+        left: calc(50% + 34px);
+    }
+
+    .ipx-cta {
+        flex-direction: column;
+    }
+
+    .ipx-cta a {
+        width: 100%;
+        max-width: 320px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .ipx-pillars * {
+        transition: none !important;
+    }
+}

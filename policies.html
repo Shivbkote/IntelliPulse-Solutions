@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b251e">
+<title>Policies | Intellipulse Solutions</title>
+<script src="footer.js"></script>
+<link rel="stylesheet" href="footer.css">
+<link rel="stylesheet" href="ips-header.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,700;1,700&display=swap" rel="stylesheet">
+<style>
+:root{--g0:#0b251e;--g1:#0a493d;--sand:#ecd6b1;--br:#4e3c26;--muted:#d9c7a6;--soft:#e9ddc4;--line:rgba(236,214,177,.28);
+--serif:"Playfair Display",Georgia,serif;--sans:'DM Sans',sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--soft);line-height:1.8;font-size:1.05rem;overflow-x:hidden;min-height:100vh;
+background:radial-gradient(circle at 10% 0,rgba(10,73,61,.6),transparent 40%),radial-gradient(circle at 95% 50%,rgba(10,73,61,.4),transparent 40%),linear-gradient(180deg,#0b251e,#050e0b 55%,#000) fixed}
+:focus-visible{outline:3px solid var(--sand);outline-offset:3px}
+.bar{position:fixed;top:0;left:0;height:4px;width:100%;transform:scaleX(0);transform-origin:left;background:linear-gradient(90deg,var(--sand),#fff);z-index:9999}
+
+/* HERO */
+.hero{position:relative;overflow:hidden;text-align:center;padding:clamp(56px,9vw,110px) 20px 90px;--mx:50%;--my:30%;
+background:radial-gradient(520px circle at var(--mx) var(--my),rgba(236,214,177,.14),transparent 60%),radial-gradient(circle at 0 100%,#0a493d,transparent 55%),var(--g0)}
+.hero::before{content:"";position:absolute;inset:0;opacity:.5;background-image:linear-gradient(rgba(236,214,177,.09) 1px,transparent 1px),linear-gradient(90deg,rgba(236,214,177,.09) 1px,transparent 1px);background-size:56px 56px;animation:grid 12s linear infinite;-webkit-mask-image:radial-gradient(ellipse at 50% 40%,#000 25%,transparent 75%);mask-image:radial-gradient(ellipse at 50% 40%,#000 25%,transparent 75%)}
+.hero>*{position:relative;z-index:2}
+.eyebrow{display:inline-flex;font-weight:700;letter-spacing:.2em;font-size:.82rem;color:var(--sand);padding:8px 18px;border:1px solid rgba(236,214,177,.4);border-radius:999px;background:rgba(236,214,177,.06);animation:rise .8s both}
+h1{font-family:var(--serif);font-weight:700;font-size:clamp(2.4rem,7.5vw,5.2rem);line-height:1.1;color:#fff;margin-top:20px;text-shadow:0 0 40px rgba(236,214,177,.25);animation:rise 1s .15s both}
+h1 em{color:var(--sand)}
+.pulse{display:block;width:min(420px,80%);height:56px;margin:6px auto 0;overflow:visible;animation:rise 1s .3s both}
+.pulse path{fill:none;stroke:var(--sand);stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:520;stroke-dashoffset:520;animation:beat 3.6s ease-in-out infinite;filter:drop-shadow(0 0 6px rgba(236,214,177,.7))}
+.orbit{position:absolute!important;right:-110px;top:-80px;width:420px;color:var(--sand);opacity:.45;z-index:1!important;pointer-events:none}
+.orbit .a{transform-origin:150px 150px;animation:spin 50s linear infinite}.orbit .b{transform-origin:150px 150px;animation:spin 30s linear infinite reverse}
+.waves{position:absolute!important;left:0;bottom:0;width:200%;height:100px;z-index:1!important;opacity:.5;animation:wx 18s linear infinite;pointer-events:none}
+.waves.w2{opacity:.28;bottom:-8px;animation-duration:26s;animation-direction:reverse}
+.waves path{fill:none;stroke:var(--sand);stroke-width:1.5}
+@keyframes grid{to{background-position:56px 56px}}@keyframes wx{to{transform:translateX(-50%)}}
+@keyframes spin{to{transform:rotate(360deg)}}@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+@keyframes beat{0%{stroke-dashoffset:520}55%,80%{stroke-dashoffset:0}100%{stroke-dashoffset:-520}}
+@keyframes float{50%{transform:translateY(-8px)}}@keyframes ring{to{transform:scale(1.35);opacity:0}}@keyframes sheen{0%,60%{left:-60%}100%{left:130%}}
+
+/* TABS */
+.tabs{position:sticky;top:0;z-index:30;padding:12px;background:rgba(11,37,30,.88);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.tabs ul{list-style:none;display:flex;gap:12px;justify-content:center;flex-wrap:wrap;max-width:1000px;margin:0 auto}
+.tab{display:flex;align-items:center;gap:10px;padding:11px 22px;border-radius:999px;border:1.5px solid var(--line);background:rgba(10,73,61,.35);color:#fff;font:600 .95rem var(--sans);cursor:pointer;transition:.3s}
+.tab svg{width:19px;height:19px;stroke:var(--sand);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;transition:.3s}
+.tab:hover{transform:translateY(-3px);border-color:var(--sand);box-shadow:0 10px 24px -12px var(--sand)}
+.tab[aria-selected=true]{background:var(--sand);color:var(--g0);border-color:var(--sand);box-shadow:0 0 30px -6px rgba(236,214,177,.6)}
+.tab[aria-selected=true] svg{stroke:var(--g0)}
+
+/* PANELS */
+main{max-width:980px;margin:0 auto;padding:clamp(24px,5vw,50px) 16px 90px}
+.panel{position:relative;background:linear-gradient(135deg,rgba(10,73,61,.75),rgba(11,37,30,.92));border:1px solid var(--line);border-radius:28px;padding:clamp(24px,5vw,56px);box-shadow:0 30px 70px -30px #000,inset 0 1px 0 rgba(236,214,177,.15);overflow:hidden}
+.js .panel{display:none}.js .panel.on{display:block;animation:pop .6s cubic-bezier(.2,.8,.2,1)}
+.panel+.panel{margin-top:30px}.js .panel+.panel{margin-top:0}
+@keyframes pop{from{opacity:0;transform:translateY(24px) scale(.98)}to{opacity:1;transform:none}}
+.panel::before{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;pointer-events:none;background:linear-gradient(100deg,transparent,rgba(236,214,177,.08),transparent);transform:skewX(-20deg);animation:sheen 8s ease-in-out infinite}
+.panel::after{content:"";position:absolute;right:-80px;bottom:-80px;width:260px;height:260px;border-radius:50%;border:2px dashed var(--sand);opacity:.25;animation:spin 30s linear infinite;pointer-events:none}
+.panel>*{position:relative;z-index:1}
+.head{display:flex;align-items:center;gap:16px;margin-bottom:24px}
+.icon{position:relative;flex:none;width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:rgba(11,37,30,.3);border:1.5px solid rgba(236,214,177,.75);animation:float 4s ease-in-out infinite}
+.icon::after{content:"";position:absolute;inset:-5px;border-radius:18px;border:1px solid var(--sand);opacity:.35;animation:ring 2.6s ease-out infinite}
+.icon svg{width:22px;height:22px;stroke:var(--sand);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+h2{font-family:var(--serif);font-weight:700;font-size:clamp(1.7rem,4vw,2.5rem);line-height:1.2;color:#fff}
+h3{font-family:var(--serif);font-weight:600;font-size:1.25rem;color:var(--sand);margin-bottom:4px}
+p{max-width:72ch;margin-bottom:1em}
+.lead{font-size:1.12rem;color:#fff}
+.wave{display:block;width:100%;height:22px;margin:30px 0}.wave path{fill:none;stroke:var(--sand);stroke-width:2.2;opacity:.55;stroke-dasharray:6 8}
+a.mail{color:var(--sand);font-weight:700;word-break:break-word}
+.sub{margin-top:28px}.note{font-size:.95rem;color:var(--muted)}
+
+/* clauses with vector timeline */
+.clauses{list-style:none;display:grid;gap:16px;margin:24px 0;counter-reset:c}
+.clauses li{position:relative;padding:20px 22px 6px 86px;border-radius:18px;background:rgba(0,0,0,.35);border:1px solid var(--line);transition:.3s}
+.clauses li:hover{transform:translateX(6px);border-color:var(--sand);box-shadow:-5px 0 0 var(--sand)}
+.clauses li::before{counter-increment:c;content:counter(c);position:absolute;left:20px;top:16px;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;font:700 1.15rem var(--serif);color:var(--g0);background:var(--sand);box-shadow:0 0 22px -4px var(--sand)}
+.clauses li:not(:last-child)::after{content:"";position:absolute;left:42px;top:64px;bottom:-18px;border-left:2px dashed rgba(236,214,177,.45)}
+.tiers{list-style:none;display:grid;gap:12px;margin:18px 0 10px}
+.tiers li{position:relative;padding:16px 20px 22px;border-radius:16px;background:rgba(0,0,0,.35);border:1px solid var(--line);overflow:hidden}
+.tiers li i{position:absolute;left:0;bottom:0;height:5px;width:var(--w);background:linear-gradient(90deg,var(--g1),var(--sand),#fff);border-radius:0 5px 5px 0;transform:scaleX(0);transform-origin:left;transition:transform 1.2s .3s cubic-bezier(.2,.8,.2,1)}
+.on .tiers li i{transform:scaleX(1)}
+.pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin:10px 0 24px}
+.pair div{padding:22px;border-radius:18px;background:rgba(0,0,0,.35);border:1px solid var(--line)}
+.pair svg{width:26px;height:26px;stroke:var(--sand);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;margin-bottom:8px}.pair p{margin:0}
+
+@media (max-width:640px){
+ body{font-size:1rem}
+ .hero{padding:36px 16px 70px}.orbit{width:240px;right:-80px;opacity:.3}.waves.w2{display:none}
+ .tabs ul{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;scrollbar-width:none}.tabs ul::-webkit-scrollbar{display:none}
+ .tab{white-space:nowrap;padding:10px 16px;font-size:.9rem}
+ .head{gap:12px}.icon{width:40px;height:40px}.icon svg{width:19px;height:19px}.icon::after{display:none}
+ .clauses li{padding:70px 18px 6px}.clauses li:not(:last-child)::after{display:none}
+ .panel{border-radius:22px}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.pulse path{stroke-dashoffset:0}.tiers li i{transform:scaleX(1)}}
+</style>
+</head>
+<body id="top">
+<script>document.documentElement.classList.add('js')</script>
+<div class="bar" id="bar"></div>
+
+<!-- ===== HEADER (unchanged) ===== -->
+<!-- ===== IPS HEADER ===== -->
+<div role="banner" class="ipx-header" id="ipxHeader">
+  <div class="ipx-header__bar">
+
+    <a class="ipx-brand" href="index.html" aria-label="Intellipulse Solutions LLP home">
+      <span class="ipx-brand__logo"><img src="./img/IPS%20Logo.avif" alt="Intellipulse Solutions Logo" width="48" height="48"></span>
+      <span class="ipx-brand__text">
+        <strong>INTELLIPULSE SOLUTIONS LLP</strong>
+        <small>PEOPLE · PURPOSE · PROGRESS</small>
+      </span>
+    </a>
+
+    <div role="navigation" class="ipx-nav" id="ipxNav" aria-label="Main navigation">
+      <a class="ipx-current" href="index.html" style="--i:1">Home</a>
+      <a href="events.html" style="--i:2">Events</a>
+      <a href="solutions.html" style="--i:3">Solutions</a>
+      <a href="policies.html" style="--i:4">Privacy Policy</a>
+
+      <!-- shows ONLY inside the mobile menu -->
+      <a class="ipx-nav__login" href="login.html" style="--i:5">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg>
+        <span>Log in</span>
+      </a>
+    </div>
+
+    <div class="ipx-header__right">
+      <!-- shows ONLY on desktop -->
+      <a class="ipx-login" href="login.html">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg>
+        <span>Log in</span>
+      </a>
+
+      <button class="ipx-burger" id="ipxMenuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="ipxNav">
+        <span class="ipx-burger__icon" aria-hidden="true"><i></i><i></i></span>
+      </button>
+    </div>
+
+  </div>
+</div>
+<div class="ipx-overlay" id="ipxOverlay"></div>
+
+<!-- your page content goes here -->
+
+<script src="ips-header.js"></script>
+<!-- ===== HERO ===== -->
+<section class="hero" id="hero">
+  <svg class="orbit" viewBox="0 0 300 300" fill="none" aria-hidden="true">
+    <circle cx="150" cy="150" r="125" stroke="currentColor"/>
+    <g class="a"><circle cx="150" cy="150" r="98" stroke="currentColor" stroke-dasharray="3 8"/><circle cx="150" cy="52" r="5" fill="currentColor"/></g>
+    <g class="b"><circle cx="150" cy="150" r="66" stroke="currentColor"/><circle cx="84" cy="150" r="5" fill="currentColor"/><path d="M150 84l6 12-6 12-6-12z" fill="currentColor"/></g>
+    <path d="M150 10V290M10 150H290" stroke="currentColor" stroke-width=".6"/><circle cx="150" cy="150" r="8" fill="currentColor"/>
+  </svg>
+  <svg class="waves" viewBox="0 0 1200 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 50 Q150 0 300 50 T600 50 T900 50 T1200 50"/></svg>
+  <svg class="waves w2" viewBox="0 0 1200 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60 Q150 15 300 60 T600 60 T900 60 T1200 60"/></svg>
+  <div class="eyebrow">OUR POLICIES</div>
+  <h1>Intellipulse <em>Solutions</em></h1>
+  <svg class="pulse" viewBox="0 0 420 56" aria-hidden="true"><path d="M2 30 H120 L140 30 L156 8 L176 52 L196 14 L210 30 H300 L316 22 L332 38 L348 30 H418"/></svg>
+</section>
+
+<nav class="tabs" aria-label="Policies">
+  <ul role="tablist">
+    <li role="presentation"><button class="tab" role="tab" id="t-privacy" data-t="privacy"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.2 8-8 9-4.8-1-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg>Privacy Policy</button></li>
+    <li role="presentation"><button class="tab" role="tab" id="t-terms" data-t="terms"><svg viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>Terms and Conditions</button></li>
+    <li role="presentation"><button class="tab" role="tab" id="t-cancel" data-t="cancel"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4M10 14l4 4M14 14l-4 4"/></svg>Cancellation &amp; Refunds Policy</button></li>
+    <li role="presentation"><button class="tab" role="tab" id="t-shipping" data-t="shipping"><svg viewBox="0 0 24 24"><path d="M3 12l18-8-7 17-3-7z"/><path d="M11 14l10-10"/></svg>Shipping Policy</button></li>
+  </ul>
+</nav>
+
+<main>
+<section id="privacy" aria-labelledby="t-privacy" class="panel" role="tabpanel">
+  <div class="head"><div class="icon"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.2 8-8 9-4.8-1-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div><h2>Privacy Policy</h2></div>
+  <p class="lead">At Intellipulse Solutions, we are committed to safeguarding the privacy of our clients and website visitors. This Privacy Policy outlines how we collect, use, and protect your personal information.</p>
+  <p>We collect information necessary to provide our services, including your name, contact details, and business information. We may use this information to communicate with you, process service requests, and improve our offerings with your consent.</p>
+  <p>We do not sell or share your personal data with third parties, except as required by law or to fulfill our services. We employ industry-standard security measures to protect your data.</p>
+  <p>By engaging with our services, you consent to the collection and use of your information as outlined in this policy and consented by you.</p>
+</section>
+
+<section id="terms" aria-labelledby="t-terms" class="panel" role="tabpanel">
+  <div class="head"><div class="icon"><svg viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg></div><h2>Terms and Conditions</h2></div>
+  <p class="lead">These Terms and Conditions govern your use of Intellipulse Solutions’ services. By accessing our services, you agree to comply with these terms. Our services are provided "as is," and we disclaim any implied warranties.</p>
+  <p>We reserve the right to modify or discontinue any service without notice. Clients are responsible for ensuring the accuracy of their information and compliance with applicable laws. Any disputes will be resolved under the jurisdiction of the courts of Himachal Pradesh, India.</p>
+  <p>These terms may be updated periodically, and continued use of our services constitutes acceptance of the revised terms.</p>
+  <svg class="wave" viewBox="0 0 600 22" preserveAspectRatio="none" aria-hidden="true"><path d="M0 11 Q37 0 75 11 T150 11 T225 11 T300 11 T375 11 T450 11 T525 11 T600 11"/></svg>
+  <h3>Terms and Conditions</h3>
+  <ol class="clauses">
+    <li><h3>Introduction</h3><p>Welcome to Intellipulse Solutions LLP, a business solutions consulting and events company registered in India. By accessing our services, you agree to be bound by the following terms and conditions. Please read them carefully.</p></li>
+    <li><h3>Services Offered</h3><p>Intellipulse Solutions LLP provides consulting services and organizes events as outlined on our website and in our promotional materials. Detailed descriptions of each service can be obtained by contacting us directly.</p></li>
+    <li><h3>Acceptance of Terms</h3><p>By using our services, you agree to these terms and conditions. If you do not agree, please refrain from using our services.</p></li>
+    <li><h3>Client Obligations</h3><p>Clients are required to provide accurate, complete, and current information as requested by Intellipulse Solutions LLP. Clients must also ensure timely payment for services as per agreed terms.</p></li>
+    <li><h3>Payment Terms</h3><p>All payments must be made in Indian Rupees. Payment terms, including deposits, final payments, and cancellation fees, will be detailed in the individual service agreements. Late payments may incur additional charges.</p></li>
+    <li><h3>Cancellation and Refund Policy</h3><p>Cancellations must be made in writing. Refunds will be processed based on the cancellation policy outlined in the service agreement. Any non-refundable deposits will be clearly stated.</p></li>
+    <li><h3>Intellectual Property</h3><p>All content, materials, and methodologies developed by Intellipulse Solutions LLP remain the intellectual property of Intellipulse Solutions LLP. Clients are granted a limited license to use these materials for the intended purpose only and with prior written consent only.</p></li>
+    <li><h3>Confidentiality</h3><p>Both parties agree to keep all confidential information disclosed during the course of the business relationship private and not to disclose it to any third parties without prior written consent.</p></li>
+    <li><h3>Liability</h3><p>Intellipulse Solutions LLP will not be liable for any indirect, special, or consequential damages arising from the use of our services. Our total liability is limited to the amount paid by the client for the specific service in question.</p></li>
+    <li><h3>Force Majeure</h3><p>Intellipulse Solutions LLP is not liable for any failure to perform its obligations under this agreement if such failure is due to circumstances beyond its reasonable control, including but not limited to acts of God, war, or government regulations.</p></li>
+    <li><h3>Governing Law</h3><p>These terms and conditions are governed by the laws of India. Any disputes arising from these terms will be subject to the exclusive jurisdiction of the courts in Dharamshala, Himachal Pradesh, India.</p></li>
+    <li><h3>Amendments</h3><p>Intellipulse Solutions LLP reserves the right to amend these terms and conditions at any time. Clients will be notified of any significant changes.</p></li>
+  </ol>
+  <p>For any queries regarding these terms and conditions, please contact us at <a class="mail" href="mailto:intellipulse.solutions@intellipulsesolutions.com">intellipulse.solutions@intellipulsesolutions.com</a></p>
+</section>
+
+<section id="cancel" aria-labelledby="t-cancel" class="panel" role="tabpanel">
+  <div class="head"><div class="icon"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4M10 14l4 4M14 14l-4 4"/></svg></div><h2>Cancellation &amp; Refunds Policy</h2></div>
+  <p class="lead">We understand that plans may change, and we aim to accommodate our clients’ needs.</p>
+  <div class="sub"><h3>Business Solutions Consultation:</h3>
+    <p>Cancellations must be submitted in writing at least 15 days prior to the scheduled service date to qualify for a full refund. Cancellations made within 10 of the service date may incur a cancellation fee as per terms of agreement of contract, with increasing charges closer to the date of service delivery. No refunds will be issued for cancellations made within 1 week of the service date. Refunds will be processed within 7 days of cancellation approval.</p></div>
+  <svg class="wave" viewBox="0 0 600 22" preserveAspectRatio="none" aria-hidden="true"><path d="M0 11 Q37 0 75 11 T150 11 T225 11 T300 11 T375 11 T450 11 T525 11 T600 11"/></svg>
+  <div class="sub" style="margin-top:0"><h3>Events:</h3>
+    <ul class="tiers">
+      <li style="--w:10%">Full refund if cancellation is 4 weeks before event date<i></i></li>
+      <li style="--w:35%">25% cancellation fee 15 days before event date<i></i></li>
+      <li style="--w:60%">50% cancellation fee 10 days before event date<i></i></li>
+      <li style="--w:85%">75% cancellation fee 7 days before event date<i></i></li>
+      <li style="--w:100%">No refund 3 days before event date.<i></i></li>
+    </ul>
+    <p class="note">(Refunds will be processed within 7 days of cancellation approval)</p></div>
+  <p>Please contact our customer service for assistance with cancellations and refunds or email us at <a class="mail" href="mailto:intellipulse.solutions@intellipulsesolutions.com">intellipulse.solutions@intellipulsesolutions.com</a></p>
+</section>
+
+<section id="shipping" aria-labelledby="t-shipping" class="panel" role="tabpanel">
+  <div class="head"><div class="icon"><svg viewBox="0 0 24 24"><path d="M3 12l18-8-7 17-3-7z"/><path d="M11 14l10-10"/></svg></div><h2>Shipping Policy</h2></div>
+  <p class="lead">As a consulting and events company, our services are delivered electronically or in person, depending on the nature of the service.</p>
+  <p>A timeline for service delivery is mentioned in the contract.</p>
+  <div class="pair">
+    <div><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><p>Electronic services, such as reports and consultations, will be delivered via email or our secure client portal.</p></div>
+    <div><svg viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11a7 7 0 10-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><p>For in-person events, details will be communicated via email. We strive to meet agreed delivery timelines, but unforeseen circumstances may cause delays, in which case we will notify you promptly and make suitable arrangements.</p></div>
+  </div>
+  <p>Please contact us at <a class="mail" href="mailto:intellipulse.solutions@intellipulsesolutions.com">intellipulse.solutions@intellipulsesolutions.com</a> for any further inquiries or assistance regarding our policies.</p>
+</section>
+</main>
+
+<!-- ===== PASTE YOUR EXISTING FOOTER HERE (<footer class="ips-footer"> ... </footer> + its year script), unchanged ===== -->
+
+<script>
+/* header menu (unchanged behaviour) */
+(function(){var h=document.getElementById("ipsHeader"),t=document.getElementById("menuToggle"),n=document.getElementById("mainNav"),o=document.getElementById("ipsOverlay");if(!h||!t||!n)return;
+function s(v){n.classList.toggle("open",v);o&&o.classList.toggle("is-visible",v);document.body.classList.toggle("menu-open",v);t.setAttribute("aria-expanded",String(v));t.setAttribute("aria-label",v?"Close menu":"Open menu")}
+t.addEventListener("click",function(){s(!n.classList.contains("open"))});o&&o.addEventListener("click",function(){s(false)});
+n.querySelectorAll("a").forEach(function(a){a.addEventListener("click",function(){s(false)})});
+document.addEventListener("keydown",function(e){if(e.key==="Escape")s(false)});window.addEventListener("resize",function(){if(innerWidth>860)s(false)});
+function f(){h.classList.toggle("is-scrolled",scrollY>12)}f();addEventListener("scroll",f,{passive:true})})();
+
+/* tabs, swipe, progress, spotlight */
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('.tab')),panels=[].slice.call(document.querySelectorAll('.panel')),
+      main=document.querySelector('main'),bar=document.getElementById('bar'),hero=document.getElementById('hero'),cur=0;
+  function show(id,sc){
+    if(!document.getElementById(id))id='privacy';
+    tabs.forEach(function(t,i){var on=t.dataset.t===id;if(on)cur=i;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;if(on&&sc)t.scrollIntoView({block:'nearest',inline:'center'})});
+    panels.forEach(function(p){p.classList.remove('on');if(p.id===id){void p.offsetWidth;p.classList.add('on')}});
+  }
+  function go(i,hash){
+    i=(i+tabs.length)%tabs.length;show(tabs[i].dataset.t,true);
+    if(hash){try{history.replaceState(null,'','#'+tabs[i].dataset.t)}catch(e){}}
+    var y=main.getBoundingClientRect().top+pageYOffset-document.querySelector('.tabs').offsetHeight-8;scrollTo({top:y,behavior:'smooth'});
+  }
+  tabs.forEach(function(t,i){
+    t.addEventListener('click',function(){go(i,true)});
+    t.addEventListener('keydown',function(e){var n=e.key==='ArrowRight'?i+1:e.key==='ArrowLeft'?i-1:null;if(n===null)return;n=(n+tabs.length)%tabs.length;tabs[n].focus();tabs[n].click()});
+  });
+  /* swipe left/right between policies on touch screens */
+  var sx=0,sy=0;
+  main.addEventListener('touchstart',function(e){sx=e.touches[0].clientX;sy=e.touches[0].clientY},{passive:true});
+  main.addEventListener('touchend',function(e){var dx=e.changedTouches[0].clientX-sx,dy=e.changedTouches[0].clientY-sy;
+    if(Math.abs(dx)>70&&Math.abs(dx)>Math.abs(dy)*1.6)go(cur+(dx<0?1:-1),true)},{passive:true});
+  addEventListener('hashchange',function(){show(location.hash.slice(1),true)});
+  show(location.hash.slice(1)||'privacy',false);
+  function prog(){var d=document.documentElement;bar.style.transform='scaleX('+Math.min(1,d.scrollTop/Math.max(1,d.scrollHeight-d.clientHeight))+')'}
+  prog();addEventListener('scroll',prog,{passive:true});
+  hero.addEventListener('pointermove',function(e){var r=hero.getBoundingClientRect();hero.style.setProperty('--mx',(e.clientX-r.left)+'px');hero.style.setProperty('--my',(e.clientY-r.top)+'px')});
+})();
+</script>
+
+
+
+<!-- =====================================================
+     INTELLIPULSE SOLUTIONS LLP — MODERN FOOTER
+===================================================== -->
+
+<footer class="ips-footer" id="ips-footer">
+
+  <div class="ips-footer__top-line"></div>
+
+  <div class="ips-footer__container">
+
+    <!-- COLUMN 01: COMPANY INFORMATION -->
+    <div class="ips-footer__company">
+
+      <span class="ips-footer__eyebrow">
+        GET IN TOUCH
+      </span>
+
+      <h3 class="ips-footer__company-name">
+        INTELLIPULSE<br>
+        <span>SOLUTIONS LLP.</span>
+      </h3>
+
+      <div class="ips-footer__divider"></div>
+
+      <div class="ips-footer__details">
+
+        <div class="ips-footer__detail">
+          <span class="ips-footer__detail-icon">
+            <svg viewBox="0 0 24 24" fill="none">
+              <path d="M12 21s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/>
+              <circle cx="12" cy="9" r="2.5"/>
+            </svg>
+          </span>
+
+          <p>
+            Red House Rakkar, Rakkar Road,<br>
+            Near Nag Mandir, Dharamshala 176215,<br>
+            Himachal Pradesh, India
+          </p>
+        </div>
+
+        <a href="mailto:connect@intellipulsesolutions.com"
+           class="ips-footer__detail">
+
+          <span class="ips-footer__detail-icon">
+            <svg viewBox="0 0 24 24" fill="none">
+              <rect x="3" y="5" width="18" height="14" rx="2"/>
+              <path d="m3 7 9 6 9-6"/>
+            </svg>
+          </span>
+
+          <p>connect@intellipulsesolutions.com</p>
+        </a>
+
+        <a href="tel:+919289470114"
+           class="ips-footer__detail">
+
+          <span class="ips-footer__detail-icon">
+            <svg viewBox="0 0 24 24" fill="none">
+              <path d="M7 3H4a1 1 0 0 0-1 1c0 9.4 7.6 17 17 17a1 1 0 0 0 1-1v-3l-5-2-2 2a14 14 0 0 1-6-6l2-2-2-5Z"/>
+            </svg>
+          </span>
+
+          <p>+91 9289470114</p>
+        </a>
+
+      </div>
+
+      <a class="ips-footer__location"
+         href="https://www.google.com/maps/search/?api=1&query=Red+House+Rakkar+Dharamshala+Himachal+Pradesh+India"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="ips-footer__location-icon">
+          <svg viewBox="0 0 24 24" fill="none">
+            <path d="M12 21s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/>
+            <circle cx="12" cy="9" r="2.5"/>
+          </svg>
+        </div>
+
+        <span>
+          <strong>VISIT OUR LOCATION</strong>
+          <small>Dharamshala, Himachal Pradesh</small>
+        </span>
+
+        <span class="ips-footer__location-arrow">↗</span>
+      </a>
+
+    </div>
+
+
+    <!-- COLUMN 02: MENU -->
+    <div class="ips-footer__menu">
+
+      <span class="ips-footer__eyebrow">
+        EXPLORE
+      </span>
+
+      <h2 class="ips-footer__heading">Menu<span>.</span></h2>
+
+      <p class="ips-footer__description">
+        Discover our work, explore our solutions
+        and stay connected with us.
+      </p>
+
+      <nav class="ips-footer__nav">
+
+   <a href="index.html" class="ips-footer__nav-link">
+          <span>01</span>
+          Home
+          <i>↗</i>
+        </a>
+
+        <a href="events.html" class="ips-footer__nav-link">
+          <span>02</span>
+          Events
+          <i>↗</i>
+        </a>
+
+        <a href="solutions.html" class="ips-footer__nav-link">
+          <span>03</span>
+          Solutions
+          <i>↗</i>
+        </a>
+
+        <a href="policies.html" class="ips-footer__nav-link">
+          <span>04</span>
+          Privacy Policy
+          <i>↗</i>
+        </a>
+
+      </nav>
+
+    </div>
+
+
+    <!-- COLUMN 03: SOCIAL LINKS -->
+    <div class="ips-footer__social">
+
+      <span class="ips-footer__eyebrow">
+        LET'S CONNECT
+      </span>
+
+      <h2 class="ips-footer__heading">
+        Socials<span>.</span>
+      </h2>
+
+      <p class="ips-footer__description">
+        Follow our journey, discover updates
+        and build meaningful connections.
+      </p>
+
+      <div class="ips-footer__social-list">
+
+        <!-- WHATSAPP -->
+        <a href="https://wa.me/919289470114"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="ips-footer__social-link">
+
+          <span class="ips-footer__social-icon ips-whatsapp">
+            <svg viewBox="0 0 24 24" fill="none">
+              <path d="M20 11.5a8.2 8.2 0 0 1-12.1 7.2L4 20l1.3-3.7A8.2 8.2 0 1 1 20 11.5Z"/>
+              <path d="M9 8.5c.4 2.5 2 4.2 4.5 5l1.5-1.2 2 1c-.2 1.2-1.2 2-2.5 2-3.5-.5-6.5-3.5-7-7 0-1.2.8-2.3 2-2.5l1 2L9 8.5Z"/>
+            </svg>
+          </span>
+
+          <span>
+            <strong>Collaborations</strong>
+            <small>Connect with our team</small>
+          </span>
+
+          <i>↗</i>
+        </a>
+
+
+        <!-- INSTAGRAM -->
+        <a href="https://www.instagram.com/"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="ips-footer__social-link">
+
+          <span class="ips-footer__social-icon ips-instagram">
+            <svg viewBox="0 0 24 24" fill="none">
+              <rect x="3" y="3" width="18" height="18" rx="5"/>
+              <circle cx="12" cy="12" r="4"/>
+              <circle cx="17.5" cy="6.5" r="1"/>
+            </svg>
+          </span>
+
+          <span>
+            <strong>Activity Updates</strong>
+            <small>Follow us on Instagram</small>
+          </span>
+
+          <i>↗</i>
+        </a>
+
+
+        <!-- FACEBOOK -->
+        <a href="https://www.facebook.com/"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="ips-footer__social-link">
+
+          <span class="ips-footer__social-icon ips-facebook">
+            <svg viewBox="0 0 24 24" fill="none">
+              <path d="M14 21v-8h3l.5-4H14V7c0-1.2.4-2 2-2h2V1.5C17.2 1.3 16.2 1 14.5 1 11 1 9 3 9 6.5V9H6v4h3v8Z"/>
+            </svg>
+          </span>
+
+          <span>
+            <strong>Activity Updates</strong>
+            <small>Join our Facebook community</small>
+          </span>
+
+          <i>↗</i>
+        </a>
+
+
+        <!-- LINKEDIN -->
+        <a href="https://www.linkedin.com/"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="ips-footer__social-link">
+
+          <span class="ips-footer__social-icon ips-linkedin">
+            <svg viewBox="0 0 24 24" fill="none">
+              <path d="M5 8.5H2V22h3V8.5ZM3.5 2A1.8 1.8 0 1 0 3.5 5.6 1.8 1.8 0 0 0 3.5 2ZM22 14c0-4-2.1-5.8-4.8-5.8a4.2 4.2 0 0 0-3.7 2V8.5h-3V22h3v-7.4c0-2 .4-4 2.9-4s2.6 2.2 2.6 4.1V22h3Z"/>
+            </svg>
+          </span>
+
+          <span>
+            <strong>Build Connections</strong>
+            <small>Connect professionally</small>
+          </span>
+
+          <i>↗</i>
+        </a>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+  <!-- BOTTOM BAR -->
+  <div class="ips-footer__bottom">
+
+    <p>
+      © <span id="ips-footer-year"></span>
+      Intellipulse Solutions LLP. All rights reserved.
+    </p>
+
+    <p class="ips-footer__bottom-tagline">
+      CONNECTING IDEAS. CREATING POSSIBILITIES.
+    </p>
+
+    <a href="#top" class="ips-footer__back-top">
+      BACK TO TOP <span>↑</span>
+    </a>
+
+  </div>
+
+</footer>
+
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    const year = document.getElementById("ips-footer-year");
+    if (year) year.textContent = new Date().getFullYear();
+  });
+</script>
+
+
+
+</body>
+
+</html>

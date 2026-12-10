@@ -1,0 +1,2012 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="theme-color" content="#0b251e">
+<meta name="description" content="Connect with Intellipulse Solutions LLP. Tell us what you are looking for and let's create something meaningful together.">
+
+<title>Let's Connect | Intellipulse Solutions LLP</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+
+<style>
+
+/* =====================================
+   01. GLOBAL VARIABLES
+===================================== */
+
+:root {
+  --green: #0a493d;
+  --dark: #0b251e;
+  --cream: #ecd6b1;
+  --brown: #4e3c26;
+
+  --white: #ffffff;
+  --black: #111511;
+
+  --muted: #727a72;
+  --border: rgba(11,37,30,.13);
+
+  --serif: 'Playfair Display', Georgia, serif;
+  --sans: 'DM Sans', sans-serif;
+
+  --ease: cubic-bezier(.22,.61,.36,1);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--sans);
+  background: #f9f7f1;
+  color: var(--dark);
+  overflow-x: hidden;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+::selection {
+  background: var(--cream);
+  color: var(--dark);
+}
+
+
+/* =====================================
+   02. BACKGROUND DECORATION
+===================================== */
+
+.contact-page {
+  min-height: 100vh;
+  position: relative;
+  overflow: hidden;
+  padding: 32px 5.5% 65px;
+  isolation: isolate;
+}
+
+.contact-page::before {
+  content: "";
+  position: absolute;
+  width: 550px;
+  height: 550px;
+  border-radius: 50%;
+  background: rgba(236,214,177,.23);
+  filter: blur(100px);
+  top: 5%;
+  left: -250px;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.contact-page::after {
+  content: "";
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  border-radius: 50%;
+  background: rgba(10,73,61,.08);
+  filter: blur(100px);
+  bottom: -200px;
+  right: -200px;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.contact-container {
+  width: 100%;
+  max-width: 1440px;
+  margin: auto;
+}
+
+
+/* =====================================
+   03. TOP NAVIGATION / BACK BUTTON
+===================================== */
+
+.contact-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 65px;
+  position: relative;
+  z-index: 5;
+  animation: slideDown .8s var(--ease) both;
+}
+
+.back-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  border: 1px solid var(--border);
+  border-radius: 50px;
+  padding: 12px 21px 12px 13px;
+  color: var(--dark);
+  background: rgba(255,255,255,.65);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  transition: .35s var(--ease);
+  cursor: pointer;
+}
+
+.back-button svg {
+  width: 19px;
+  height: 19px;
+  transition: transform .3s ease;
+}
+
+.back-button:hover {
+  background: var(--dark);
+  color: white;
+  border-color: var(--dark);
+  transform: translateX(-3px);
+}
+
+.back-button:hover svg {
+  transform: translateX(-4px);
+}
+
+.topbar-note {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: var(--muted);
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+  background: #3d9771;
+  border-radius: 50%;
+  box-shadow: 0 0 0 5px rgba(61,151,113,.12);
+  animation: statusPulse 2s infinite;
+}
+
+
+/* =====================================
+   04. MAIN GRID
+===================================== */
+
+.contact-layout {
+  display: grid;
+  grid-template-columns: .9fr 1.1fr;
+  gap: clamp(45px, 7vw, 115px);
+  align-items: start;
+}
+
+
+/* =====================================
+   05. LEFT CONTENT
+===================================== */
+
+.contact-intro {
+  padding-top: 22px;
+  position: relative;
+  animation: revealLeft 1s var(--ease) both;
+}
+
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--green);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 28px;
+}
+
+.eyebrow::before {
+  content: "";
+  width: 32px;
+  height: 1px;
+  background: var(--green);
+}
+
+.contact-heading {
+  font-family: var(--serif);
+  font-size: clamp(49px, 5.5vw, 78px);
+  font-weight: 400;
+  line-height: 1.08;
+  letter-spacing: -2.5px;
+  color: var(--dark);
+}
+
+.contact-heading em {
+  display: block;
+  color: var(--green);
+  font-weight: 400;
+  padding-right: 5px;
+}
+
+.heading-decoration {
+  width: 105px;
+  height: 3px;
+  background: var(--cream);
+  margin: 27px 0;
+  position: relative;
+}
+
+.heading-decoration::after {
+  content: "";
+  position: absolute;
+  width: 30px;
+  height: 3px;
+  background: var(--green);
+  left: 0;
+  animation: lineMove 3s ease-in-out infinite alternate;
+}
+
+.intro-description {
+  max-width: 465px;
+  color: #69736c;
+  font-size: 14px;
+  line-height: 2;
+  margin-bottom: 32px;
+}
+
+
+/* =====================================
+   06. CONTACT BENEFITS
+===================================== */
+
+.contact-points {
+  display: grid;
+  gap: 15px;
+  margin-bottom: 43px;
+}
+
+.contact-point {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.point-icon {
+  width: 43px;
+  height: 43px;
+  border-radius: 50%;
+  background: rgba(10,73,61,.08);
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  color: var(--green);
+}
+
+.point-icon svg {
+  width: 19px;
+  height: 19px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.point-text strong {
+  display: block;
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.point-text span {
+  display: block;
+  font-size: 11px;
+  color: var(--muted);
+}
+
+
+/* =====================================
+   07. CONTACT INFORMATION
+===================================== */
+
+.contact-details {
+  border-top: 1px solid var(--border);
+  padding-top: 25px;
+}
+
+.detail-label {
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: var(--muted);
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+
+.detail-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 13px;
+  margin-bottom: 15px;
+  color: var(--dark);
+  transition: .3s;
+  width: fit-content;
+}
+
+.detail-link svg {
+  width: 18px;
+  height: 18px;
+  stroke: var(--green);
+  fill: none;
+  stroke-width: 1.7;
+}
+
+.detail-link:hover {
+  color: var(--green);
+  transform: translateX(5px);
+}
+
+
+/* =====================================
+   08. ANIMATED VECTOR ART
+===================================== */
+
+.contact-art {
+  position: absolute;
+  right: -50px;
+  bottom: -65px;
+  width: 245px;
+  height: 245px;
+  pointer-events: none;
+  opacity: .65;
+  color: var(--green);
+}
+
+.art-outer {
+  transform-origin: center;
+  animation: rotateArt 35s linear infinite;
+}
+
+.art-inner {
+  transform-origin: center;
+  animation: rotateArt 22s linear infinite reverse;
+}
+
+.art-pulse {
+  transform-origin: center;
+  animation: artPulse 3s ease-in-out infinite;
+}
+
+
+/* =====================================
+   09. FORM CARD
+===================================== */
+
+.contact-form-card {
+  background: rgba(255,255,255,.94);
+  border: 1px solid rgba(78,60,38,.09);
+  border-radius: 7px;
+  padding: clamp(28px, 4vw, 52px);
+  position: relative;
+  box-shadow:
+    0 25px 80px rgba(11,37,30,.075),
+    0 3px 15px rgba(11,37,30,.025);
+
+  animation: revealRight 1s var(--ease) both;
+  animation-delay: .15s;
+}
+
+.contact-form-card::before {
+  content: "";
+  position: absolute;
+  top: -1px;
+  left: 35px;
+  right: 35px;
+  height: 3px;
+  background: var(--green);
+}
+
+.form-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 32px;
+  gap: 15px;
+}
+
+.form-heading h2 {
+  font-family: var(--serif);
+  font-size: 31px;
+  font-weight: 500;
+  color: var(--dark);
+}
+
+.form-heading p {
+  font-size: 11px;
+  color: var(--muted);
+  margin-top: 7px;
+}
+
+.form-number {
+  font-family: var(--serif);
+  font-size: 45px;
+  color: rgba(10,73,61,.12);
+}
+
+
+/* =====================================
+   10. FORM FIELDS
+===================================== */
+
+.form-section-label {
+  font-size: 10px;
+  letter-spacing: 2px;
+  font-weight: 700;
+  color: var(--green);
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.form-section-label::after {
+  content: "";
+  height: 1px;
+  flex: 1;
+  background: var(--border);
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px 17px;
+}
+
+.form-field {
+  min-width: 0;
+}
+
+.form-field.full {
+  grid-column: 1 / -1;
+}
+
+.form-field label {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  color: #343f37;
+  margin-bottom: 9px;
+}
+
+.form-field label span {
+  color: #b75d4a;
+}
+
+.form-field input,
+.form-field select,
+.form-field textarea {
+  display: block;
+  width: 100%;
+  border: 1px solid #e5e7df;
+  border-radius: 3px;
+  background: #fbfaf7;
+  color: var(--dark);
+  padding: 14px 14px;
+  outline: none;
+  font-size: 12px;
+  transition: .3s ease;
+  appearance: none;
+}
+
+.form-field input::placeholder,
+.form-field textarea::placeholder {
+  color: #a5aaa2;
+}
+
+.form-field input:focus,
+.form-field select:focus,
+.form-field textarea:focus {
+  border-color: var(--green);
+  background: white;
+  box-shadow: 0 0 0 3px rgba(10,73,61,.07);
+}
+
+.form-field textarea {
+  min-height: 110px;
+  resize: vertical;
+  line-height: 1.7;
+}
+
+.select-wrap {
+  position: relative;
+}
+
+.select-wrap::after {
+  content: "";
+  position: absolute;
+  right: 16px;
+  top: 50%;
+  width: 7px;
+  height: 7px;
+  border-right: 1.5px solid var(--green);
+  border-bottom: 1.5px solid var(--green);
+  transform: translateY(-70%) rotate(45deg);
+  pointer-events: none;
+}
+
+.form-field select {
+  cursor: pointer;
+  padding-right: 35px;
+}
+
+.form-field select:invalid {
+  color: #a5aaa2;
+}
+
+.form-divider {
+  height: 1px;
+  background: var(--border);
+  margin: 30px 0;
+}
+
+
+/* =====================================
+   11. RADIO / PREFERENCES
+===================================== */
+
+.preference-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.preference-option {
+  position: relative;
+}
+
+.preference-option input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.preference-option label {
+  border: 1px solid #e4e6de;
+  background: #fbfaf7;
+  padding: 11px 15px;
+  border-radius: 3px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  font-size: 11px;
+  font-weight: 600;
+  transition: .3s;
+}
+
+.preference-option label svg {
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+}
+
+.preference-option input:checked + label {
+  background: var(--dark);
+  border-color: var(--dark);
+  color: white;
+}
+
+.preference-option label:hover {
+  border-color: var(--green);
+}
+
+.preference-option input:focus-visible + label {
+  outline: 2px solid var(--green);
+  outline-offset: 3px;
+}
+
+
+/* =====================================
+   12. CONSENT
+===================================== */
+
+.consent-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+  margin: 26px 0;
+}
+
+.consent-row input {
+  width: 15px;
+  height: 15px;
+  margin-top: 2px;
+  accent-color: var(--green);
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+.consent-row label {
+  color: #778078;
+  font-size: 10px;
+  line-height: 1.8;
+  cursor: pointer;
+}
+
+
+/* =====================================
+   13. SUBMIT BUTTON
+===================================== */
+
+.submit-button {
+  width: 100%;
+  min-height: 58px;
+  border: none;
+  border-radius: 3px;
+  background: var(--green);
+  color: white;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 23px;
+  cursor: pointer;
+  transition: .4s var(--ease);
+  overflow: hidden;
+}
+
+.submit-button span {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.submit-button svg {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  transition: transform .3s;
+}
+
+.submit-button:hover {
+  background: var(--dark);
+  transform: translateY(-3px);
+  box-shadow: 0 12px 25px rgba(11,37,30,.18);
+}
+
+.submit-button:hover svg {
+  transform: translate(4px,-4px);
+}
+
+.form-note {
+  text-align: center;
+  color: #9ba097;
+  font-size: 10px;
+  margin-top: 16px;
+  line-height: 1.7;
+}
+
+
+/* =====================================
+   14. WHATSAPP NOTICE
+===================================== */
+
+.whatsapp-notice {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 18px;
+  background: #edf5ed;
+  border: 1px solid rgba(61,151,113,.15);
+  padding: 12px 14px;
+  border-radius: 3px;
+}
+
+.whatsapp-notice svg {
+  width: 19px;
+  height: 19px;
+  flex-shrink: 0;
+  stroke: #347c57;
+  fill: none;
+  stroke-width: 1.7;
+}
+
+.whatsapp-notice p {
+  font-size: 10px;
+  color: #53725d;
+  line-height: 1.6;
+}
+
+
+/* =====================================
+   15. ERROR / SUCCESS MESSAGE
+===================================== */
+
+.form-status {
+  display: none;
+  margin-top: 16px;
+  padding: 13px;
+  font-size: 11px;
+  line-height: 1.7;
+  border-radius: 3px;
+}
+
+.form-status.error {
+  display: block;
+  color: #9b3529;
+  background: #fff0ed;
+}
+
+.form-status.success {
+  display: block;
+  color: #24633e;
+  background: #edf5ed;
+}
+
+
+/* =====================================
+   16. ANIMATIONS
+===================================== */
+
+@keyframes slideDown {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes revealLeft {
+  from { opacity: 0; transform: translateX(-35px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes revealRight {
+  from { opacity: 0; transform: translateX(35px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes rotateArt {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes artPulse {
+  0%,100% { transform: scale(1); opacity: .5; }
+  50% { transform: scale(1.12); opacity: 1; }
+}
+
+@keyframes statusPulse {
+  0%,100% { box-shadow: 0 0 0 5px rgba(61,151,113,.12); }
+  50% { box-shadow: 0 0 0 9px rgba(61,151,113,.04); }
+}
+
+@keyframes lineMove {
+  from { transform: translateX(0); }
+  to { transform: translateX(75px); }
+}
+
+
+/* =====================================
+   17. RESPONSIVE TABLET
+===================================== */
+
+@media(max-width: 1000px) {
+
+  .contact-page {
+    padding: 28px 4% 55px;
+  }
+
+  .contact-layout {
+    grid-template-columns: .85fr 1.15fr;
+    gap: 35px;
+  }
+
+  .contact-heading {
+    font-size: 55px;
+  }
+
+  .contact-art {
+    width: 175px;
+    height: 175px;
+    right: -25px;
+  }
+
+  .contact-form-card {
+    padding: 30px 25px;
+  }
+
+}
+
+
+/* =====================================
+   18. RESPONSIVE MOBILE
+===================================== */
+
+@media(max-width: 700px) {
+
+  .contact-page {
+    padding: 20px 18px 40px;
+  }
+
+  .contact-topbar {
+    margin-bottom: 42px;
+  }
+
+  .topbar-note {
+    font-size: 9px;
+    letter-spacing: 1px;
+  }
+
+  .back-button {
+    font-size: 10px;
+    padding: 10px 15px 10px 11px;
+    gap: 7px;
+  }
+
+  .contact-layout {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .contact-intro {
+    padding-top: 0;
+  }
+
+  .eyebrow {
+    font-size: 10px;
+    margin-bottom: 20px;
+  }
+
+  .contact-heading {
+    font-size: clamp(47px, 12vw, 66px);
+    letter-spacing: -2px;
+  }
+
+  .intro-description {
+    font-size: 13px;
+    line-height: 1.9;
+    max-width: 100%;
+  }
+
+  .contact-points {
+    grid-template-columns: 1fr 1fr;
+    gap: 16px 10px;
+    margin-bottom: 27px;
+  }
+
+  .contact-point {
+    align-items: flex-start;
+    gap: 9px;
+  }
+
+  .point-icon {
+    width: 35px;
+    height: 35px;
+  }
+
+  .point-icon svg {
+    width: 16px;
+    height: 16px;
+  }
+
+  .point-text strong {
+    font-size: 11px;
+  }
+
+  .point-text span {
+    font-size: 9px;
+    line-height: 1.5;
+  }
+
+  .contact-details {
+    padding-top: 20px;
+  }
+
+  .contact-art {
+    width: 130px;
+    height: 130px;
+    bottom: -35px;
+    right: -15px;
+    opacity: .4;
+  }
+
+  .contact-form-card {
+    padding: 27px 20px;
+  }
+
+  .form-heading h2 {
+    font-size: 27px;
+  }
+
+  .form-heading p {
+    font-size: 10px;
+    line-height: 1.6;
+  }
+
+  .form-number {
+    font-size: 36px;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+    gap: 17px;
+  }
+
+  .form-field.full {
+    grid-column: auto;
+  }
+
+  .form-field input,
+  .form-field select,
+  .form-field textarea {
+    font-size: 13px;
+    padding: 14px;
+  }
+
+  .preference-options {
+    gap: 8px;
+  }
+
+  .preference-option label {
+    padding: 10px 11px;
+    font-size: 10px;
+  }
+
+  .submit-button {
+    min-height: 56px;
+    padding: 0 16px;
+    font-size: 10px;
+  }
+
+}
+
+@media(max-width: 370px) {
+
+  .contact-page {
+    padding-left: 13px;
+    padding-right: 13px;
+  }
+
+  .contact-form-card {
+    padding: 23px 15px;
+  }
+
+  .contact-points {
+    grid-template-columns: 1fr;
+  }
+
+  .topbar-note {
+    font-size: 8px;
+  }
+
+}
+
+
+/* =====================================
+   19. ACCESSIBILITY
+===================================== */
+
+@media(prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: .01ms !important;
+  }
+}
+
+</style>
+</head>
+
+
+<body>
+
+<main class="contact-page">
+
+<div class="contact-container">
+
+  <!-- BACK BUTTON -->
+
+  <div class="contact-topbar">
+
+    <a href="solutions.html" class="back-button" id="backButton">
+
+      <svg viewBox="0 0 24 24" fill="none"
+           stroke="currentColor" stroke-width="1.7"
+           stroke-linecap="round" stroke-linejoin="round">
+
+        <path d="M19 12H5"/>
+        <path d="m12 19-7-7 7-7"/>
+
+      </svg>
+
+      Back to Solutions
+
+    </a>
+
+
+    <div class="topbar-note">
+
+      <span class="status-dot"></span>
+
+      LET'S START SOMETHING MEANINGFUL
+
+    </div>
+
+  </div>
+
+
+
+  <!-- MAIN CONTENT -->
+
+  <div class="contact-layout">
+
+
+    <!-- LEFT CONTENT -->
+
+    <section class="contact-intro">
+
+      <div class="eyebrow">
+        GET IN TOUCH
+      </div>
+
+
+      <h1 class="contact-heading">
+
+        Every great
+        <em>journey begins</em>
+        with a conversation.
+
+      </h1>
+
+
+      <div class="heading-decoration"></div>
+
+
+      <p class="intro-description">
+
+        Whether you have a clear vision or are still exploring
+        possibilities, we would love to hear from you.
+
+        Tell us what you are looking for. Our team will connect
+        with you and help you find the right expertise,
+        perspective and approach for your journey.
+
+      </p>
+
+
+      <!-- BENEFITS -->
+
+      <div class="contact-points">
+
+
+        <div class="contact-point">
+
+          <div class="point-icon">
+
+            <svg viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="9"/>
+              <path d="M12 7v5l3 2"/>
+            </svg>
+
+          </div>
+
+          <div class="point-text">
+
+            <strong>Thoughtful Guidance</strong>
+
+            <span>Conversations that matter.</span>
+
+          </div>
+
+        </div>
+
+
+
+        <div class="contact-point">
+
+          <div class="point-icon">
+
+            <svg viewBox="0 0 24 24">
+              <path d="M12 3 14.5 9.5 21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5L12 3Z"/>
+            </svg>
+
+          </div>
+
+          <div class="point-text">
+
+            <strong>Personalised Approach</strong>
+
+            <span>Solutions shaped around you.</span>
+
+          </div>
+
+        </div>
+
+
+
+        <div class="contact-point">
+
+          <div class="point-icon">
+
+            <svg viewBox="0 0 24 24">
+              <path d="M4 5h16v12H8l-4 4V5Z"/>
+              <path d="M8 9h8M8 13h5"/>
+            </svg>
+
+          </div>
+
+          <div class="point-text">
+
+            <strong>Meaningful Collaboration</strong>
+
+            <span>Built around shared purpose.</span>
+
+          </div>
+
+        </div>
+
+
+
+        <div class="contact-point">
+
+          <div class="point-icon">
+
+            <svg viewBox="0 0 24 24">
+              <path d="m5 12 4 4L19 6"/>
+              <circle cx="12" cy="12" r="10"/>
+            </svg>
+
+          </div>
+
+          <div class="point-text">
+
+            <strong>Human First</strong>
+
+            <span>Your story deserves to be heard.</span>
+
+          </div>
+
+        </div>
+
+
+      </div>
+
+
+
+      <!-- CONTACT DETAILS -->
+
+      <div class="contact-details">
+
+        <div class="detail-label">
+          DIRECT CONNECTION
+        </div>
+
+
+        <a class="detail-link"
+           href="mailto:connect@intellipulsesolutions.com">
+
+          <svg viewBox="0 0 24 24">
+            <rect x="3" y="5" width="18" height="14" rx="2"/>
+            <path d="m3 7 9 6 9-6"/>
+          </svg>
+
+          connect@intellipulsesolutions.com
+
+        </a>
+
+
+        <a class="detail-link"
+           href="tel:+919289470114">
+
+          <svg viewBox="0 0 24 24">
+            <path d="M7 3H4a1 1 0 0 0-1 1c0 9.4 7.6 17 17 17a1 1 0 0 0 1-1v-3l-5-2-2 2a14 14 0 0 1-6-6l2-2-2-5Z"/>
+          </svg>
+
+          +91 9289470114
+
+        </a>
+
+      </div>
+
+
+
+      <!-- DECORATIVE VECTOR -->
+
+      <svg class="contact-art"
+           viewBox="0 0 240 240"
+           fill="none"
+           aria-hidden="true">
+
+        <g class="art-outer"
+           stroke="currentColor"
+           stroke-width=".8">
+
+          <circle cx="120" cy="120" r="105"
+                  stroke-dasharray="3 8"/>
+
+          <circle cx="120" cy="120" r="90"/>
+
+          <path d="M120 5V235M5 120H235"/>
+
+          <path d="M120 15 126 27 120 39 114 27Z"
+                fill="currentColor"/>
+
+          <path d="M225 120 213 126 201 120 213 114Z"
+                fill="currentColor"/>
+
+        </g>
+
+
+        <g class="art-inner"
+           stroke="currentColor"
+           stroke-width="1">
+
+          <circle cx="120" cy="120" r="62"
+                  stroke-dasharray="4 6"/>
+
+          <circle cx="120" cy="120" r="38"/>
+
+        </g>
+
+
+        <g class="art-pulse">
+
+          <circle cx="120" cy="120" r="10"
+                  fill="#ecd6b1"/>
+
+          <circle cx="120" cy="120" r="5"
+                  fill="#0a493d"/>
+
+        </g>
+
+      </svg>
+
+
+    </section>
+
+
+
+    <!-- RIGHT CONTACT FORM -->
+
+    <section class="contact-form-card">
+
+      <div class="form-heading">
+
+        <div>
+
+          <h2>Let's Talk.</h2>
+
+          <p>Share a little about yourself and what you need.</p>
+
+        </div>
+
+        <div class="form-number">01.</div>
+
+      </div>
+
+
+
+      <form id="contactForm">
+
+        <!-- FORM CATEGORY -->
+
+        <div class="form-section-label">
+          01 — YOUR INFORMATION
+        </div>
+
+
+        <div class="form-grid">
+
+
+          <div class="form-field">
+
+            <label for="fullName">
+              Full Name <span>*</span>
+            </label>
+
+            <input
+              type="text"
+              id="fullName"
+              name="fullName"
+              placeholder="Enter your full name"
+              autocomplete="name"
+              maxlength="100"
+              required>
+
+          </div>
+
+
+
+          <div class="form-field">
+
+            <label for="email">
+              Email Address <span>*</span>
+            </label>
+
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="your@email.com"
+              autocomplete="email"
+              maxlength="150"
+              required>
+
+          </div>
+
+
+
+          <div class="form-field">
+
+            <label for="phone">
+              Phone / WhatsApp Number <span>*</span>
+            </label>
+
+            <input
+              type="tel"
+              id="phone"
+              name="phone"
+              placeholder="+91 XXXXX XXXXX"
+              autocomplete="tel"
+              maxlength="20"
+              pattern="[+0-9() .-]{7,20}"
+              required>
+
+          </div>
+
+
+
+          <div class="form-field">
+
+            <label for="location">
+              Your Location
+            </label>
+
+            <input
+              type="text"
+              id="location"
+              name="location"
+              placeholder="City / Country"
+              autocomplete="address-level2"
+              maxlength="100">
+
+          </div>
+
+
+
+          <div class="form-field full">
+
+            <label for="organization">
+              Organisation / Profession
+            </label>
+
+            <input
+              type="text"
+              id="organization"
+              name="organization"
+              placeholder="Company, profession, institution or individual"
+              maxlength="150">
+
+          </div>
+
+
+        </div>
+
+
+
+        <div class="form-divider"></div>
+
+
+
+        <!-- REQUIREMENTS -->
+
+        <div class="form-section-label">
+          02 — WHAT ARE YOU LOOKING FOR?
+        </div>
+
+
+
+        <div class="form-grid">
+
+
+          <div class="form-field full">
+
+            <label for="service">
+              Select a Service <span>*</span>
+            </label>
+
+            <div class="select-wrap">
+
+              <select id="service"
+                      name="service"
+                      required>
+
+                <option value="" disabled selected>
+                  Choose the service you are interested in
+                </option>
+
+                <option>Talent Profiling</option>
+
+                <option>Mentorship Access</option>
+
+                <option>Branding & Design</option>
+
+                <option>Documentary Storytelling</option>
+
+                <option>Social Media Marketing</option>
+
+                <option>Business Consulting</option>
+
+                <option>Leadership Development</option>
+
+                <option>Personal Transformation</option>
+
+                <option>Guest Lectures</option>
+
+                <option>Emotional Intelligence Workshops</option>
+
+                <option>Multiple Services</option>
+
+                <option>Not Sure Yet — Need Guidance</option>
+
+              </select>
+
+            </div>
+
+          </div>
+
+
+
+          <div class="form-field">
+
+            <label for="budget">
+              Expected Budget
+            </label>
+
+            <div class="select-wrap">
+
+              <select id="budget" name="budget">
+
+                <option value="">Select a range</option>
+
+                <option>Not decided yet</option>
+
+                <option>Below ₹5,000</option>
+
+                <option>₹5,000 – ₹15,000</option>
+
+                <option>₹15,000 – ₹50,000</option>
+
+                <option>₹50,000 – ₹1,00,000</option>
+
+                <option>Above ₹1,00,000</option>
+
+                <option>Open to discussion</option>
+
+              </select>
+
+            </div>
+
+          </div>
+
+
+
+          <div class="form-field">
+
+            <label for="timeline">
+              Preferred Timeline
+            </label>
+
+            <div class="select-wrap">
+
+              <select id="timeline" name="timeline">
+
+                <option value="">Select timeline</option>
+
+                <option>Immediately</option>
+
+                <option>Within 1 Week</option>
+
+                <option>Within 1 Month</option>
+
+                <option>Within 3 Months</option>
+
+                <option>Just Exploring</option>
+
+              </select>
+
+            </div>
+
+          </div>
+
+
+
+          <div class="form-field full">
+
+            <label for="message">
+              Tell Us More About Your Requirements <span>*</span>
+            </label>
+
+            <textarea
+              id="message"
+              name="message"
+              placeholder="Tell us about your goals, challenges, ideas or what you would like us to help you with..."
+              maxlength="2000"
+              required></textarea>
+
+          </div>
+
+
+        </div>
+
+
+
+        <div class="form-divider"></div>
+
+
+
+        <!-- PREFERENCE -->
+
+        <div class="form-section-label">
+          03 — HOW SHOULD WE CONNECT?
+        </div>
+
+
+
+        <div class="preference-options">
+
+
+          <div class="preference-option">
+
+            <input
+              type="radio"
+              id="whatsapp"
+              name="preference"
+              value="WhatsApp"
+              checked>
+
+            <label for="whatsapp">
+
+              <svg viewBox="0 0 24 24">
+                <path d="M20 11.5a8.2 8.2 0 0 1-12.1 7.2L4 20l1.3-3.7A8.2 8.2 0 1 1 20 11.5Z"/>
+                <path d="M9 8.5c.4 2.5 2 4.2 4.5 5l1.5-1.2 2 1"/>
+              </svg>
+
+              WhatsApp
+
+            </label>
+
+          </div>
+
+
+
+          <div class="preference-option">
+
+            <input
+              type="radio"
+              id="call"
+              name="preference"
+              value="Phone Call">
+
+            <label for="call">
+
+              <svg viewBox="0 0 24 24">
+                <path d="M7 3H4a1 1 0 0 0-1 1c0 9.4 7.6 17 17 17a1 1 0 0 0 1-1v-3l-5-2-2 2a14 14 0 0 1-6-6l2-2-2-5Z"/>
+              </svg>
+
+              Phone Call
+
+            </label>
+
+          </div>
+
+
+
+          <div class="preference-option">
+
+            <input
+              type="radio"
+              id="emailPreference"
+              name="preference"
+              value="Email">
+
+            <label for="emailPreference">
+
+              <svg viewBox="0 0 24 24">
+                <rect x="3" y="5" width="18" height="14" rx="2"/>
+                <path d="m3 7 9 6 9-6"/>
+              </svg>
+
+              Email
+
+            </label>
+
+          </div>
+
+
+        </div>
+
+
+
+        <!-- CONSENT -->
+
+        <div class="consent-row">
+
+          <input
+            type="checkbox"
+            id="consent"
+            name="consent"
+            required>
+
+          <label for="consent">
+
+            I agree to be contacted by Intellipulse Solutions LLP
+            regarding my enquiry. I understand that my submitted
+            information will be shared through WhatsApp to initiate
+            this conversation.
+
+          </label>
+
+        </div>
+
+
+
+        <!-- SUBMIT -->
+
+        <button type="submit" class="submit-button">
+
+          <span>
+            Send My Enquiry
+
+            <svg viewBox="0 0 24 24">
+              <path d="M5 12h14"/>
+              <path d="m13 5 7 7-7 7"/>
+            </svg>
+          </span>
+
+          <span>↗</span>
+
+        </button>
+
+
+
+        <div class="whatsapp-notice">
+
+          <svg viewBox="0 0 24 24">
+            <path d="M20 11.5a8.2 8.2 0 0 1-12.1 7.2L4 20l1.3-3.7A8.2 8.2 0 1 1 20 11.5Z"/>
+            <path d="M9 8.5c.4 2.5 2 4.2 4.5 5l1.5-1.2 2 1"/>
+          </svg>
+
+          <p>
+            Your enquiry will be prepared as a WhatsApp message.
+            You can review and send it directly to our team.
+          </p>
+
+        </div>
+
+
+        <div id="formStatus"
+             class="form-status"
+             role="status"
+             aria-live="polite"></div>
+
+
+        <p class="form-note">
+          INTELLIPULSE SOLUTIONS LLP · PEOPLE · PURPOSE · PROGRESS
+        </p>
+
+
+        <!-- HIDDEN BOT FIELD -->
+
+        <input
+          type="text"
+          name="website"
+          id="website"
+          autocomplete="off"
+          tabindex="-1"
+          aria-hidden="true"
+          style="position:absolute;left:-9999px;">
+
+      </form>
+
+    </section>
+
+  </div>
+
+</div>
+
+</main>
+
+
+
+<!-- =====================================
+     JAVASCRIPT
+===================================== -->
+
+<script>
+
+/* =====================================
+   01. BACK BUTTON
+===================================== */
+
+const backButton = document.getElementById("backButton");
+
+backButton.addEventListener("click", function(event) {
+
+  if (window.history.length > 1) {
+
+    event.preventDefault();
+    window.history.back();
+
+  }
+
+});
+
+
+/* =====================================
+   02. GET SERVICE FROM URL
+===================================== */
+
+const params = new URLSearchParams(window.location.search);
+
+const requestedService = params.get("service");
+
+const serviceSelect = document.getElementById("service");
+
+const serviceAliases = {
+
+  "talent": "Talent Profiling",
+  "talent-profiling": "Talent Profiling",
+
+  "mentorship": "Mentorship Access",
+  "free-consultation": "Mentorship Access",
+
+  "branding": "Branding & Design",
+  "branding-design": "Branding & Design",
+
+  "documentary": "Documentary Storytelling",
+
+  "social-media": "Social Media Marketing",
+
+  "consulting": "Business Consulting",
+
+  "leadership": "Leadership Development",
+
+  "transformation": "Personal Transformation",
+
+  "lectures": "Guest Lectures",
+
+  "workshops": "Emotional Intelligence Workshops"
+
+};
+
+
+if (requestedService) {
+
+  const normalisedService = requestedService
+    .toLowerCase()
+    .trim();
+
+  const matchedService =
+    serviceAliases[normalisedService] ||
+    requestedService;
+
+  const matchingOption = Array.from(
+    serviceSelect.options
+  ).find(option =>
+    option.value.toLowerCase() === matchedService.toLowerCase() ||
+    option.text.toLowerCase() === matchedService.toLowerCase()
+  );
+
+  if (matchingOption) {
+    serviceSelect.value = matchingOption.value;
+  }
+
+}
+
+
+/* =====================================
+   03. FORM SUBMISSION
+===================================== */
+
+const contactForm = document.getElementById("contactForm");
+
+const formStatus = document.getElementById("formStatus");
+
+contactForm.addEventListener("submit", function(event) {
+
+  event.preventDefault();
+
+  formStatus.className = "form-status";
+  formStatus.textContent = "";
+
+  if (!contactForm.reportValidity()) {
+    return;
+  }
+
+  /* Simple spam protection */
+
+  const honeypot = document.getElementById("website");
+
+  if (honeypot.value.trim() !== "") {
+    return;
+  }
+
+  /* GET FORM VALUES */
+
+  const data = new FormData(contactForm);
+
+  const fullName = data.get("fullName").trim();
+  const email = data.get("email").trim();
+  const phone = data.get("phone").trim();
+  const location = data.get("location").trim();
+  const organization = data.get("organization").trim();
+
+  const service = data.get("service");
+  const budget = data.get("budget");
+  const timeline = data.get("timeline");
+
+  const message = data.get("message").trim();
+  const preference = data.get("preference");
+
+
+  /* BUILD WHATSAPP MESSAGE */
+
+  const whatsappMessage =
+
+`HELLO INTELLIPULSE SOLUTIONS LLP!
+
+I would like to connect with your team regarding your services.
+
+━━━━━━━━━━━━━━━━━━━━
+
+PERSONAL INFORMATION
+
+Name: ${fullName}
+
+Email: ${email}
+
+Phone / WhatsApp: ${phone}
+
+Location: ${location || "Not provided"}
+
+Organisation / Profession: ${organization || "Not provided"}
+
+
+━━━━━━━━━━━━━━━━━━━━
+
+SERVICE REQUIREMENTS
+
+Interested Service: ${service}
+
+Expected Budget: ${budget || "Not specified"}
+
+Preferred Timeline: ${timeline || "Not specified"}
+
+
+━━━━━━━━━━━━━━━━━━━━
+
+PROJECT / ENQUIRY DETAILS
+
+${message}
+
+
+━━━━━━━━━━━━━━━━━━━━
+
+CONTACT PREFERENCE
+
+Preferred Contact Method: ${preference}
+
+
+━━━━━━━━━━━━━━━━━━━━
+
+Source: Website Contact Form
+
+Thank you!
+`;
+
+
+  /* OPEN WHATSAPP */
+
+  const whatsappNumber = "919289470114";
+
+  const whatsappURL =
+    "https://wa.me/" +
+    whatsappNumber +
+    "?text=" +
+    encodeURIComponent(whatsappMessage);
+
+
+  const whatsappWindow = window.open(
+    whatsappURL,
+    "_blank"
+  );
+
+
+  if (whatsappWindow) {
+
+    formStatus.className = "form-status success";
+
+    formStatus.textContent =
+      "Your enquiry is ready in WhatsApp. Please review your message and press Send to submit it to our team.";
+
+  } else {
+
+    formStatus.className = "form-status error";
+
+    formStatus.textContent =
+      "Your browser blocked the WhatsApp window. Please allow pop-ups and submit again, or use the direct WhatsApp link below.";
+
+    const fallback = document.createElement("a");
+
+    fallback.href = whatsappURL;
+    fallback.target = "_blank";
+    fallback.rel = "noopener noreferrer";
+    fallback.textContent = " Open WhatsApp to send your enquiry";
+
+    fallback.style.display = "inline-block";
+    fallback.style.marginTop = "8px";
+    fallback.style.color = "#0a493d";
+    fallback.style.fontWeight = "700";
+
+    formStatus.appendChild(fallback);
+
+  }
+
+});
+
+
+/* =====================================
+   04. ANIMATE FORM FIELDS ON FOCUS
+===================================== */
+
+document.querySelectorAll(
+  ".form-field input, .form-field select, .form-field textarea"
+).forEach(field => {
+
+  field.addEventListener("focus", function() {
+    this.closest(".form-field").style.transform = "translateY(-2px)";
+  });
+
+  field.addEventListener("blur", function() {
+    this.closest(".form-field").style.transform = "translateY(0)";
+  });
+
+});
+
+</script>
+
+</body>
+</html>
